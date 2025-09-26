@@ -1,0 +1,6 @@
+﻿{
+  "swaggerFilePath": "swagger.json",
+  "outputPath": "Generated",
+  "namespaceName": "ApiClient",
+  "useAbsolutePaths": false
+}
